@@ -636,6 +636,7 @@
 .tut-char:is([data-tut-mood="sleepy"], [data-tut-mood="dreamy"], [data-tut-mood="yawn"]) .tut-lid { animation: none; opacity: 1; }
 .tut-char:is([data-tut-mood="sleepy"], [data-tut-mood="dreamy"]) .tut-breathe { animation-duration: 6.4s; }
 .tut-char:is([data-tut-mood="sleepy"], [data-tut-mood="dreamy"]) .tut-look { animation: none; transform: translate(0, 0.8px); }
+.tut-char:is([data-tut-mood="sleepy"], [data-tut-mood="dreamy"]) .tut-turn { animation: none; transform: none; }
 /* sleepy: the head sinks slowly to one side and comes back */
 .tut-char[data-tut-mood="sleepy"] .tut-bob { animation: tut-doze 6.4s ease-in-out infinite; }
 /* dreamy: a slow sway */
@@ -712,6 +713,7 @@
 /* sad: brows up, eyes down, a frown, a tear rolling; it droops */
 .tut-char:is([data-tut-feel="sad"], [data-tut-feel="guilty"]) .tut-brows { opacity: 1; }
 .tut-char[data-tut-feel="sad"] .tut-look { animation: none; transform: translate(0, 1px); }
+.tut-char[data-tut-feel="sad"] .tut-turn { animation: none; transform: none; }
 .tut-char[data-tut-feel="sad"]:not([data-tut-mood="talking"]) .tut-frown { opacity: 1; }
 .tut-char[data-tut-feel="sad"] .tut-tear { opacity: 1; animation: tut-tear 2s steps(1) infinite; }
 .tut-char[data-tut-feel="sad"] .tut-fc { opacity: 0; }
@@ -720,6 +722,7 @@
 
 /* guilty: looks away and down, a wobbly mouth, a sweat drop, shifts from foot to foot */
 .tut-char[data-tut-feel="guilty"] .tut-look { animation: none; transform: translate(-1.4px, 0.9px); }
+.tut-char[data-tut-feel="guilty"] .tut-turn { animation: none; transform: rotateY(-10deg); }
 .tut-char[data-tut-feel="guilty"]:not([data-tut-mood="talking"]) .tut-wobble { opacity: 1; }
 .tut-char[data-tut-feel="guilty"] .tut-sweat { opacity: 1; animation: tut-sweat 2.4s steps(1) infinite; }
 .tut-char[data-tut-feel="guilty"] > .tut-lean { transform: rotate(4deg) scale(0.97); }
@@ -851,6 +854,7 @@
 .tut-char[data-tut-feel="surprised"] .tut-wow { opacity: 1; }
 .tut-char[data-tut-feel="surprised"]:not([data-tut-mood="talking"]) .tut-wow-mouth { opacity: 1; }
 .tut-char[data-tut-feel="curious"] .tut-look { animation: none; transform: translate(1px, -0.9px); }
+.tut-char[data-tut-feel="curious"] .tut-turn { animation: none; transform: rotateY(10deg); }
 .tut-char[data-tut-feel="curious"] .tut-brow-up { opacity: 1; }
 .tut-char[data-tut-feel="curious"] .tut-ask { opacity: 1; animation: tut-ask 1.4s steps(1) infinite; }
 .tut-char[data-tut-feel="curious"]:not([data-tut-mood="talking"]) .tut-hmm { opacity: 1; }
@@ -927,6 +931,7 @@
 .tut-char[data-tut-feel="shy"] .tut-blush { opacity: 0.85; }
 .tut-char[data-tut-feel="shy"] .tut-fc { opacity: 0; }
 .tut-char[data-tut-feel="shy"] .tut-look { animation: none; transform: translate(-1.3px, 1.1px); }
+.tut-char[data-tut-feel="shy"] .tut-turn { animation: none; transform: rotateY(-10deg); }
 .tut-char[data-tut-feel="shy"]:not([data-tut-mood="talking"]) .tut-smile { opacity: 1; }
 .tut-char[data-tut-feel="shy"] > .tut-lean { transform: rotate(-5deg) scale(0.97); }
 .tut-char[data-tut-feel="cool"] .tut-shades { opacity: 1; }
@@ -938,6 +943,7 @@
 .tut-char[data-tut-feel="grumpy"] .tut-steam { animation: tut-steam 1.2s steps(1) infinite; }
 .tut-char[data-tut-feel="grumpy"]:not([data-tut-mood="talking"]) .tut-pout { opacity: 1; }
 .tut-char[data-tut-feel="grumpy"] .tut-look { animation: none; transform: translate(0, 0.6px); }
+.tut-char[data-tut-feel="grumpy"] .tut-turn { animation: none; transform: none; }
 .tut-char[data-tut-feel="scared"] :is(.tut-fright, .tut-sweat) { opacity: 1; }
 .tut-char[data-tut-feel="scared"]:not([data-tut-mood="talking"]) .tut-wobble { opacity: 1; }
 .tut-char[data-tut-feel="scared"] > .tut-lean { transform: scale(0.94); }
